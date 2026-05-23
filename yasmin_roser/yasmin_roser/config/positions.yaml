@@ -1,0 +1,55 @@
+destinos:
+  - nombre: "Universidad"
+    posicion:
+      x: 1.0
+      y: 2.0
+      z: 0.0
+    orientacion:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+  - nombre: "Hotel"
+    posicion:
+      x: 0.0
+      y: 2.0
+      z: 0.0
+    orientacion:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 0.75
+
+  - nombre: "Estación"
+    posicion:
+      x: -1.0
+      y: -2.0
+      z: 0.0
+    orientacion:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 0.50
+
+  - nombre: "Gimnasio"
+    posicion:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    orientacion:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 0.25
+
+  - nombre: "Casa"
+    posicion:
+      x: -1.98
+      y: -0.50
+      z: 0.0
+    orientacion:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0

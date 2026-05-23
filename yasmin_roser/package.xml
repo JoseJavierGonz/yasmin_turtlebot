@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>yasmin_roser</name>
+  <version>0.0.0</version>
+  <description>Navegación autónoma con Yasmin para TurtleBot3</description>
+  <maintainer email="jgonzg22@estudiantes.unileon.es">joseja</maintainer>
+  <license>Apache 2.0</license>
+
+  <!-- Dependencias principales -->
+  <depend>rclpy</depend>
+  <depend>yasmin</depend>
+  <depend>yasmin_ros</depend>
+  <depend>nav2_simple_commander</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>sensor_msgs</depend>  <!-- Para LIDAR -->
+  <depend>yasmin_viewer</depend>
+
+  <!-- Dependencias de ejecución -->
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>navigation2_ignition_gazebo_turtlebot3</exec_depend>
+  <exec_depend>python3-gtts</exec_depend>  <!-- Para voz -->
+  <exec_depend>python3-speechrecognition</exec_depend>
+  <exec_depend>python3-expiringdict</exec_depend>
+
+  <!-- Dependencias de construcción -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Testing -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+  <build_type>ament_python</build_type>
+  <ament_python>
+    <package name="yasmin_roser"/>
+  </ament_python>
+  </export>
+</package>
